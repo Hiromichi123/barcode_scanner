@@ -12,7 +12,7 @@ from sensor_msgs.msg import Image
 from std_msgs.msg import Empty, CameraInfo
 from ros2_tools_msgs.msg import EulerAnglesPose
 
-from . import yolo
+from barcode import Barcode, BarcodeManager
 from utils import utils
 
 class FrameData:
@@ -35,7 +35,6 @@ class scanner_node(utils):
         self.bridge = CvBridge()
         self.d435_info = d435Info(615.0, 615.0, 320.0, 240.0) # d435内参
         self.current_frame = None # 按帧存储信息FrameData
-        self.barcodelist = [] # 二维码列表
 
         # d435内参
         self.camera_info_sub = self.create_subscription(
@@ -52,11 +51,11 @@ class scanner_node(utils):
             depth=5
         )
 
-        # 时间近似同步器
+        # 图像+里程计
         self.rgb_sub = Subscriber(Image, '/camera/camera/color/image_raw', qos_profile)
         self.depth_sub = Subscriber(Image, '/camera/camera/depth/image_rect_raw', qos_profile)
         self.odom_sub = Subscriber(EulerAnglesPose, '/lidar/euler_angles_pose', qos_profile)
-        self.time_sync = ApproximateTimeSynchronizer(
+        self.time_sync = ApproximateTimeSynchronizer( # 时间近似同步器
             [self.rgb_sub, self.depth_sub, self.odom_sub],
             queue_size=10,
             slop=0.05
@@ -143,7 +142,7 @@ class scanner_node(utils):
     def classify(self):
         img_copy = self.rgb_img.copy()
         try:
-            YOLO_results = yolo.infer(self.rgb_img) # 进行yolo推理
+            YOLO_results = self.infer(self.rgb_img) # 进行yolo推理
         except Exception as e:
             self.get_logger().error(f"YOLO推理失败: {e}")
             return img_copy
@@ -163,13 +162,13 @@ class scanner_node(utils):
                 self.get_logger().info(f"无效深度值: {depth_value}m")
                 continue
 
-            # 2. 将yolo坐标转换为相机坐标系下的3D坐标
+            # 2. 将yolo坐标转换为相机系下的坐标
             # 相机坐标系：x向右，y向下，z向前
             camera_x = (center_x_pixel - self.camera_cx) * depth_value / self.camera_fx
             camera_y = (center_y_pixel - self.camera_cy) * depth_value / self.camera_fy
             camera_z = depth_value
 
-            # 3. 坐标系转换，相机 → 机体坐标系
+            # 3. 坐标系转换，相机系 → 机体系
             # 相机安装偏移
             camera_offset_x = 0.05  # 相对雷达中心向前10cm
             camera_offset_y = 0.0   # 相对雷达中心线上
@@ -187,15 +186,45 @@ class scanner_node(utils):
             global_y = self.y + (robot_local_x * sin_yaw + robot_local_y * cos_yaw)
             global_z = self.z + robot_local_z
 
-            detection_count += 1
             self.get_logger().info(
-                f"检测{detection_count}: "
                 f"像素=({center_x_pixel},{center_y_pixel}), "
                 f"深度={depth_value:.2f}m, "
-                f"相机坐标=({camera_x:.2f},{camera_y:.2f},{camera_z:.2f}), "
-                f"机器人局部=({robot_local_x:.2f},{robot_local_y:.2f},{robot_local_z:.2f}), "
+                f"相机系本地坐标=({camera_x:.2f},{camera_y:.2f},{camera_z:.2f}), "
+                f"机体系本地坐标=({robot_local_x:.2f},{robot_local_y:.2f},{robot_local_z:.2f}), "
                 f"全局坐标=({global_x:.2f},{global_y:.2f},{global_z:.2f})"
             )
+
+            # 5. 判重
+            result.set_3d_global_coordinates(global_x, global_y, global_z) # 设置全局坐标
+            self.barcode_manager.add_barcode(result) # 添加新扫码结果
+
+            # 6. 绘制结果
+            x1, y1, x2, y2 = map(int, result.box)
+            cv2.rectangle(img_copy, (x1, y1), (x2, y2), color=(0, 255, 0), thickness=2)
+
+            # 显示多信息
+            lines = [
+                f"ID:{result.id} CLS:{result.cls_id} Conf:{result.confidence:.2f}",
+                f"Pixel:({center_x_pixel},{center_y_pixel}) Depth:{depth_value:.2f}m",
+                f"Cam:({camera_x:.2f},{camera_y:.2f},{camera_z:.2f})",
+                f"Robot:({robot_local_x:.2f},{robot_local_y:.2f},{robot_local_z:.2f})",
+                f"Global:({global_x:.2f},{global_y:.2f},{global_z:.2f})"
+            ]
+
+            # 绘制文本背景和文本
+            line_height = 20
+            for i, line in enumerate(lines):
+                text_y = y1 - 10 - (len(lines) - 1 - i) * line_height
+                if text_y < 0:  # 如果超出图像顶部，改为显示在框内
+                    text_y = y1 + 20 + i * line_height
+                
+                # 获取文本尺寸
+                (text_width, text_height), _ = cv2.getTextSize(line, cv2.FONT_HERSHEY_SIMPLEX, 0.4, 1)
+                # 绘制文本框 + 文本
+                cv2.rectangle(img_copy, (x1, text_y - text_height - 2), 
+                            (x1 + text_width, text_y + 2), (0, 0, 0), -1)
+                cv2.putText(img_copy, line, (x1, text_y), 
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.4, (255, 255, 255), 1)
 
         return img_copy
 
