@@ -1,0 +1,251 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-df7947402a5670569bab.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "ros2_tools__py",
+					"jsonFile" : "directory-ros2_tools__py-f8c8b146c9d1b22755b0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jetson/ros2/barcode_scanner/build/ros2_tools/ros2_tools__py",
+					"targetIndexes" : 
+					[
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ros2_tools",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ros2_tools_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ros2_tools_egg-3b521442ca441656bc01.json",
+					"name" : "ament_cmake_python_build_ros2_tools_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_ros2_tools::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_ros2_tools-e80db423485780c712eb.json",
+					"name" : "ament_cmake_python_symlink_ros2_tools",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "d435_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-d435_node-5a606774a72651481de0.json",
+					"name" : "d435_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_data_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_data_node-25545e228c784522dde4.json",
+					"name" : "lidar_data_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools-37d33c363b17d67228b6.json",
+					"name" : "ros2_tools",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__cpp-ba1c0217964cd56ecc52.json",
+					"name" : "ros2_tools__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ros2_tools__py::@37857f846f58f1eb8045",
+					"jsonFile" : "target-ros2_tools__py-af8951e2f567f55cf616.json",
+					"name" : "ros2_tools__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_generator_c-4091ba1c21afae38ce93.json",
+					"name" : "ros2_tools__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_generator_py-288085bf35e7d744c10d.json",
+					"name" : "ros2_tools__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_c-13cd35099566cd492a6e.json",
+					"name" : "ros2_tools__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_c__pyext-bf603917fc567dae1b0f.json",
+					"name" : "ros2_tools__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_cpp-a5fb2110df14e8954cf3.json",
+					"name" : "ros2_tools__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_fastrtps_c-2bdd72f2c239cefcdab7.json",
+					"name" : "ros2_tools__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_fastrtps_c__pyext-31bc035fc5f6d3b35595.json",
+					"name" : "ros2_tools__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_fastrtps_cpp-c96d6ad64bf33618754f.json",
+					"name" : "ros2_tools__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_introspection_c-6191a67b1229299f368e.json",
+					"name" : "ros2_tools__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_introspection_c__pyext-f7ee7cf4a4fe1bb00f2c.json",
+					"name" : "ros2_tools__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools__rosidl_typesupport_introspection_cpp-b857b7409afee9de92dd.json",
+					"name" : "ros2_tools__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_tools_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_tools_uninstall-d494d4290d40f0f735c1.json",
+					"name" : "ros2_tools_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-4026007768d35f036470.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/jetson/ros2/barcode_scanner/build/ros2_tools",
+		"source" : "/home/jetson/ros2/barcode_scanner/ros2_tools"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

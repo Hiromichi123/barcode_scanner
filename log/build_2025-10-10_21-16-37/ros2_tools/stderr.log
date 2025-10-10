@@ -1,0 +1,10 @@
+In file included from [01m[K/home/jetson/ros2/barcode_scanner/build/ros2_tools/rosidl_generator_c/ros2_tools/msg/detail/lidar_pose__functions.h:19[m[K,
+                 from [01m[K/home/jetson/ros2/barcode_scanner/build/ros2_tools/rosidl_generator_c/ros2_tools/msg/detail/lidar_pose__functions.c:4[m[K:
+[01m[K/home/jetson/ros2/barcode_scanner/build/ros2_tools/rosidl_generator_c/ros2_tools/msg/detail/lidar_pose__struct.h:22:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg/detail/header__struct.h: No such file or directory
+   22 | #include [01;31m[K"std_msgs/msg/detail/header__struct.h"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ros2_tools__rosidl_generator_c.dir/build.make:105: CMakeFiles/ros2_tools__rosidl_generator_c.dir/rosidl_generator_c/ros2_tools/msg/detail/lidar_pose__functions.c.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:217: CMakeFiles/ros2_tools__rosidl_generator_c.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

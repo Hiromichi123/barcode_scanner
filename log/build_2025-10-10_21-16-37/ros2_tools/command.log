@@ -1,0 +1,2 @@
+Invoking command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --build /home/jetson/ros2/barcode_scanner/build/ros2_tools -- -j8 -l8
+Invoked command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --build /home/jetson/ros2/barcode_scanner/build/ros2_tools -- -j8 -l8

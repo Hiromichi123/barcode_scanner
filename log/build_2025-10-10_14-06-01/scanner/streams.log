@@ -1,0 +1,25 @@
+[1.058s] Invoking command in '/home/jetson/ros2/barcode_scanner/build/scanner': PYTHONPATH=/home/jetson/ros2/barcode_scanner/build/scanner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/ros2/barcode_scanner/build/scanner/build --no-deps symlink_data
+[1.508s] running develop
+[1.778s] running egg_info
+[1.778s] creating scanner.egg-info
+[1.778s] writing scanner.egg-info/PKG-INFO
+[1.779s] writing dependency_links to scanner.egg-info/dependency_links.txt
+[1.779s] writing entry points to scanner.egg-info/entry_points.txt
+[1.779s] writing requirements to scanner.egg-info/requires.txt
+[1.779s] writing top-level names to scanner.egg-info/top_level.txt
+[1.780s] writing manifest file 'scanner.egg-info/SOURCES.txt'
+[1.782s] reading manifest file 'scanner.egg-info/SOURCES.txt'
+[1.783s] writing manifest file 'scanner.egg-info/SOURCES.txt'
+[1.785s] running build_ext
+[1.786s] Creating /home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages/scanner.egg-link (link to .)
+[1.787s] Installing scanner script to /home/jetson/ros2/barcode_scanner/install/scanner/lib/scanner
+[1.788s] 
+[1.788s] Installed /home/jetson/ros2/barcode_scanner/build/scanner
+[1.788s] running symlink_data
+[1.789s] creating /home/jetson/ros2/barcode_scanner/install/scanner/share/ament_index
+[1.789s] creating /home/jetson/ros2/barcode_scanner/install/scanner/share/ament_index/resource_index
+[1.789s] creating /home/jetson/ros2/barcode_scanner/install/scanner/share/ament_index/resource_index/packages
+[1.790s] symbolically linking /home/jetson/ros2/barcode_scanner/build/scanner/resource/scanner -> /home/jetson/ros2/barcode_scanner/install/scanner/share/ament_index/resource_index/packages
+[1.790s] symbolically linking /home/jetson/ros2/barcode_scanner/build/scanner/package.xml -> /home/jetson/ros2/barcode_scanner/install/scanner/share/scanner
+[1.790s] symbolically linking /home/jetson/ros2/barcode_scanner/build/scanner/launch/scanner.launch.py -> /home/jetson/ros2/barcode_scanner/install/scanner/share/scanner
+[1.851s] Invoked command in '/home/jetson/ros2/barcode_scanner/build/scanner' returned '0': PYTHONPATH=/home/jetson/ros2/barcode_scanner/build/scanner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/ros2/barcode_scanner/build/scanner/build --no-deps symlink_data

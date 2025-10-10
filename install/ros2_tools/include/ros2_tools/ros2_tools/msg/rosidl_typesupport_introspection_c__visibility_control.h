@@ -1,0 +1,1 @@
+/home/jetson/ros2/barcode_scanner/build/ros2_tools/rosidl_typesupport_introspection_c/ros2_tools/msg/rosidl_typesupport_introspection_c__visibility_control.h

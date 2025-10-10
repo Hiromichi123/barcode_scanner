@@ -1,20 +1,18 @@
 import os
 from typing import List
-
 import cv2
+import numpy as np
 import rclpy
 from rclpy.node import Node
 from queue import Queue
 import threading
 from std_msgs.msg import Empty
-from numpy import np
 from ultralytics import YOLO
-from . import Barcode
-from barcode import Barcode, BarcodeManager
+from .barcode import Barcode, BarcodeManager
 
 # 获取模型文件的绝对路径
 current_dir = os.path.dirname(os.path.abspath(__file__))
-model_path = os.path.join(current_dir, "yolo_cut.pt")
+model_path = os.path.join(current_dir, "best.pt")
 model_cut = YOLO(model_path, verbose=False)
 
 class utils(Node):
@@ -35,7 +33,7 @@ class utils(Node):
     # 模型预热
     def warmup_model(self):
         input = np.zeros((960, 960, 3), dtype=np.uint8)
-        Barcode.infer_cut(input)
+        model_cut.predict(input)
         return self
 
     # 启动处理线程
@@ -92,7 +90,7 @@ if __name__ == "__main__":
         raise FileNotFoundError("找不到图片")
     
     utils = utils("test_utils")
-    results = utils.infer(img)
+    results = utils.model_cut.predict(img)
     for result in results:
         print(result.id, result.name, result.confidence, type(result.square_cut_img))
 

@@ -1,0 +1,236 @@
+[0.020s] Invoking command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake /home/jetson/ros2/barcode_scanner/ros2_tools -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jetson/ros2/barcode_scanner/install/ros2_tools
+[0.124s] -- The C compiler identification is GNU 11.4.0
+[0.225s] -- The CXX compiler identification is GNU 11.4.0
+[0.247s] -- Detecting C compiler ABI info
+[0.376s] -- Detecting C compiler ABI info - done
+[0.399s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.400s] -- Detecting C compile features
+[0.401s] -- Detecting C compile features - done
+[0.409s] -- Detecting CXX compiler ABI info
+[0.551s] -- Detecting CXX compiler ABI info - done
+[0.577s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.577s] -- Detecting CXX compile features
+[0.579s] -- Detecting CXX compile features - done
+[0.589s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.888s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.012s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.103s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.193s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.204s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.218s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.239s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.266s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.342s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.347s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.512s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.568s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.635s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.652s] -- Looking for pthread.h
+[1.788s] -- Looking for pthread.h - found
+[1.788s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.930s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.934s] -- Found Threads: TRUE  
+[2.055s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.072s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.096s] -- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)
+[2.115s] -- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[2.139s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.141s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.141s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.293s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.321s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.354s] -- Found OpenCV: /usr (found version "4.8.0") 
+[2.356s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[2.831s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.463s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.702s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.751s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.757s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.819s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.819s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.820s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.820s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[3.859s] -- Found PythonExtra: .so  
+[3.980s] -- Configuring done
+[4.051s] -- Generating done
+[4.074s] -- Build files have been written to: /home/jetson/ros2/barcode_scanner/build/ros2_tools
+[4.100s] Invoked command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake /home/jetson/ros2/barcode_scanner/ros2_tools -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jetson/ros2/barcode_scanner/install/ros2_tools
+[4.104s] Invoking command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --build /home/jetson/ros2/barcode_scanner/build/ros2_tools -- -j8 -l8
+[4.182s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.199s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.199s] [  8%] [32mBuilding CXX object CMakeFiles/d435_node.dir/src/d435_node.cpp.o[0m
+[4.215s] [  8%] Built target ament_cmake_python_symlink_ros2_tools
+[4.651s] [  8%] Built target ros2_tools__cpp
+[4.652s] [ 11%] [32mBuilding C object CMakeFiles/ros2_tools__rosidl_generator_c.dir/rosidl_generator_c/ros2_tools/msg/detail/lidar_pose__functions.c.o[0m
+[4.664s] running egg_info
+[4.665s] creating ros2_tools.egg-info
+[4.666s] writing ros2_tools.egg-info/PKG-INFO
+[4.666s] writing dependency_links to ros2_tools.egg-info/dependency_links.txt
+[4.666s] writing top-level names to ros2_tools.egg-info/top_level.txt
+[4.667s] writing manifest file 'ros2_tools.egg-info/SOURCES.txt'
+[4.670s] [ 17%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[4.670s] [ 17%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[4.671s] reading manifest file 'ros2_tools.egg-info/SOURCES.txt'
+[4.672s] writing manifest file 'ros2_tools.egg-info/SOURCES.txt'
+[4.672s] [ 20%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[4.739s] [ 20%] Built target ament_cmake_python_build_ros2_tools_egg
+[4.746s] [ 22%] [32m[1mLinking C shared library libros2_tools__rosidl_generator_c.so[0m
+[4.811s] [ 22%] Built target ros2_tools__rosidl_generator_c
+[4.830s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.831s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.834s] [ 31%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.083s] [ 34%] [32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros2_tools/msg/lidar_pose__type_support.cpp.o[0m
+[5.124s] [ 37%] [32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros2_tools/msg/detail/lidar_pose__type_support.cpp.o[0m
+[5.135s] [ 40%] [32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros2_tools/msg/detail/dds_fastrtps/lidar_pose__type_support.cpp.o[0m
+[5.268s] [ 42%] [32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros2_tools/msg/lidar_pose__type_support.cpp.o[0m
+[5.304s] [ 45%] [32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros2_tools/msg/detail/lidar_pose__type_support_c.cpp.o[0m
+[5.314s] [ 48%] [32mBuilding C object CMakeFiles/ros2_tools__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros2_tools/msg/detail/lidar_pose__type_support.c.o[0m
+[5.342s] [ 51%] [32m[1mLinking CXX shared library libros2_tools__rosidl_typesupport_c.so[0m
+[5.382s] [ 54%] [32m[1mLinking C shared library libros2_tools__rosidl_typesupport_introspection_c.so[0m
+[5.423s] [ 54%] Built target ros2_tools__rosidl_typesupport_c
+[5.442s] [ 54%] Built target ros2_tools__rosidl_typesupport_introspection_c
+[5.597s] [ 57%] [32m[1mLinking CXX shared library libros2_tools__rosidl_typesupport_cpp.so[0m
+[5.662s] [ 57%] Built target ros2_tools__rosidl_typesupport_cpp
+[5.699s] [ 60%] [32mBuilding CXX object CMakeFiles/lidar_data_node.dir/src/lidar_data_node.cpp.o[0m
+[5.831s] [ 62%] [32m[1mLinking CXX shared library libros2_tools__rosidl_typesupport_introspection_cpp.so[0m
+[5.877s] [ 65%] [32m[1mLinking CXX shared library libros2_tools__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.897s] [ 65%] Built target ros2_tools__rosidl_typesupport_introspection_cpp
+[5.924s] [ 68%] [32m[1mLinking CXX shared library libros2_tools__rosidl_typesupport_fastrtps_c.so[0m
+[5.998s] [ 68%] Built target ros2_tools__rosidl_typesupport_fastrtps_cpp
+[6.042s] [ 68%] Built target ros2_tools__rosidl_typesupport_fastrtps_c
+[6.077s] [ 68%] Built target ros2_tools
+[6.112s] [ 71%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.655s] [ 71%] Built target ros2_tools__py
+[6.692s] [ 74%] [32mBuilding C object CMakeFiles/ros2_tools__rosidl_generator_py.dir/rosidl_generator_py/ros2_tools/msg/_lidar_pose_s.c.o[0m
+[6.893s] [ 77%] [32m[1mLinking C shared library rosidl_generator_py/ros2_tools/libros2_tools__rosidl_generator_py.so[0m
+[6.957s] [ 77%] Built target ros2_tools__rosidl_generator_py
+[6.995s] [ 85%] [32mBuilding C object CMakeFiles/ros2_tools__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_c.c.o[0m
+[6.995s] [ 85%] [32mBuilding C object CMakeFiles/ros2_tools__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.995s] [ 85%] [32mBuilding C object CMakeFiles/ros2_tools__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[7.160s] [ 88%] [32m[1mLinking C shared library rosidl_generator_py/ros2_tools/ros2_tools_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[7.162s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/ros2_tools/ros2_tools_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[7.175s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/ros2_tools/ros2_tools_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[7.217s] [ 94%] Built target ros2_tools__rosidl_typesupport_introspection_c__pyext
+[7.222s] [ 94%] Built target ros2_tools__rosidl_typesupport_fastrtps_c__pyext
+[7.233s] [ 94%] Built target ros2_tools__rosidl_typesupport_c__pyext
+[10.509s] [01m[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:[m[K In constructor ‘[01m[KLidarDataNode::LidarDataNode()[m[K’:
+[10.509s] [01m[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:15:21:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kqos_profile[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[10.509s]    15 |         rclcpp::QoS [01;35m[Kqos_profile[m[K = rclcpp::QoS(rclcpp::KeepLast(10)).best_effort();
+[10.509s]       |                     [01;35m[K^~~~~~~~~~~[m[K
+[16.408s] [ 97%] [32m[1mLinking CXX executable d435_node[0m
+[16.855s] /usr/bin/ld: warning: libopencv_imgcodecs.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgcodecs.so.408
+[16.857s] /usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.408
+[17.484s] [ 97%] Built target d435_node
+[21.785s] [100%] [32m[1mLinking CXX executable lidar_data_node[0m
+[22.544s] [100%] Built target lidar_data_node
+[22.568s] Invoked command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --build /home/jetson/ros2/barcode_scanner/build/ros2_tools -- -j8 -l8
+[22.588s] Invoking command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --install /home/jetson/ros2/barcode_scanner/build/ros2_tools
+[22.603s] -- Install configuration: ""
+[22.604s] -- Execute custom install script
+[22.605s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ament_index/resource_index/rosidl_interfaces/ros2_tools
+[22.621s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__functions.h
+[22.638s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__struct.h
+[22.654s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__type_support.h
+[22.670s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/lidar_pose.h
+[22.686s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/rosidl_generator_c__visibility_control.h
+[22.701s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/environment/library_path.sh
+[22.717s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/environment/library_path.dsv
+[22.734s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__rosidl_typesupport_fastrtps_c.h
+[22.748s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[22.765s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__builder.hpp
+[22.781s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__struct.hpp
+[22.798s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__traits.hpp
+[22.814s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__type_support.hpp
+[22.829s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/lidar_pose.hpp
+[22.845s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/rosidl_generator_cpp__visibility_control.hpp
+[22.862s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[22.877s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[22.893s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__rosidl_typesupport_introspection_c.h
+[22.908s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[22.925s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/include/ros2_tools/ros2_tools/msg/detail/lidar_pose__rosidl_typesupport_introspection_cpp.hpp
+[22.941s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/environment/pythonpath.sh
+[22.958s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/environment/pythonpath.dsv
+[22.975s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools-0.0.0-py3.10.egg-info/PKG-INFO
+[22.992s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools-0.0.0-py3.10.egg-info/SOURCES.txt
+[23.007s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools-0.0.0-py3.10.egg-info/dependency_links.txt
+[23.023s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools-0.0.0-py3.10.egg-info/top_level.txt
+[23.040s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/__init__.py
+[23.058s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_c.c
+[23.073s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_fastrtps_c.c
+[23.088s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_introspection_c.c
+[23.104s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/libros2_tools__rosidl_generator_py.so
+[23.120s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/msg/__init__.py
+[23.135s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/msg/_lidar_pose.py
+[23.151s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/msg/_lidar_pose_s.c
+[23.167s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/ros2_tools_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[23.182s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/ros2_tools_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[23.197s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/ros2_tools_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[23.214s] -- Up-to-date symlink: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/ros2_tools_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[23.214s] -- Up-to-date symlink: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/ros2_tools_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[23.215s] -- Up-to-date symlink: /home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/ros2_tools_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[23.216s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/msg/LidarPose.idl
+[23.233s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/msg/LidarPose.msg
+[23.249s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/ros2_tools/lidar_data_node
+[23.265s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/ros2_tools/d435_node
+[23.282s] -- Up-to-date symlink: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/msg/LidarPose.msg
+[23.282s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ament_index/resource_index/package_run_dependencies/ros2_tools
+[23.299s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ament_index/resource_index/parent_prefix_path/ros2_tools
+[23.317s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/environment/ament_prefix_path.sh
+[23.333s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/environment/ament_prefix_path.dsv
+[23.349s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/environment/path.sh
+[23.364s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/environment/path.dsv
+[23.381s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/local_setup.bash
+[23.398s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/local_setup.sh
+[23.414s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/local_setup.zsh
+[23.429s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/local_setup.dsv
+[23.444s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.dsv
+[23.461s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ament_index/resource_index/packages/ros2_tools
+[23.477s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/rosidl_cmake-extras.cmake
+[23.494s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ament_cmake_export_include_directories-extras.cmake
+[23.510s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ament_cmake_export_libraries-extras.cmake
+[23.526s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ament_cmake_export_targets-extras.cmake
+[23.543s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[23.559s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ament_cmake_export_dependencies-extras.cmake
+[23.575s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[23.591s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_toolsConfig.cmake
+[23.607s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_toolsConfig-version.cmake
+[23.623s] -- Symlinking: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.xml
+[23.641s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_generator_c.so
+[23.642s] -- Set runtime path of "/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_generator_c.so" to ""
+[23.643s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_fastrtps_c.so
+[23.644s] -- Set runtime path of "/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_fastrtps_c.so" to ""
+[23.644s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_fastrtps_cpp.so
+[23.645s] -- Set runtime path of "/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_fastrtps_cpp.so" to ""
+[23.646s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_introspection_c.so
+[23.646s] -- Set runtime path of "/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_introspection_c.so" to ""
+[23.647s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_c.so
+[23.648s] -- Set runtime path of "/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_c.so" to ""
+[23.648s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_introspection_cpp.so
+[23.649s] -- Set runtime path of "/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_introspection_cpp.so" to ""
+[23.649s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_cpp.so
+[23.650s] -- Set runtime path of "/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_typesupport_cpp.so" to ""
+[23.716s] Listing '/home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools'...
+[23.716s] Compiling '/home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/__init__.py'...
+[23.716s] Listing '/home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/msg'...
+[23.717s] Compiling '/home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/msg/__init__.py'...
+[23.717s] Compiling '/home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages/ros2_tools/msg/_lidar_pose.py'...
+[23.726s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_generator_py.so
+[23.726s] -- Set runtime path of "/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/libros2_tools__rosidl_generator_py.so" to ""
+[23.726s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_generator_cExport.cmake
+[23.727s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_generator_cExport-noconfig.cmake
+[23.727s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_typesupport_fastrtps_cExport.cmake
+[23.727s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[23.727s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_generator_cppExport.cmake
+[23.728s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_typesupport_fastrtps_cppExport.cmake
+[23.728s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[23.729s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_tools__rosidl_typesupport_introspection_cExport.cmake
+[23.729s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_tools__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[23.730s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_tools__rosidl_typesupport_cExport.cmake
+[23.731s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_tools__rosidl_typesupport_cExport-noconfig.cmake
+[23.731s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_tools__rosidl_typesupport_introspection_cppExport.cmake
+[23.732s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_tools__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[23.732s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_tools__rosidl_typesupport_cppExport.cmake
+[23.733s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/ros2_tools__rosidl_typesupport_cppExport-noconfig.cmake
+[23.733s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_generator_pyExport.cmake
+[23.734s] -- Installing: /home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/cmake/export_ros2_tools__rosidl_generator_pyExport-noconfig.cmake
+[23.741s] Invoked command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --install /home/jetson/ros2/barcode_scanner/build/ros2_tools

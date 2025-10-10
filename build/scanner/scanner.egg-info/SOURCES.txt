@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+launch/scanner.launch.py
+resource/scanner
+scanner/__init__.py
+scanner.egg-info/PKG-INFO
+scanner.egg-info/SOURCES.txt
+scanner.egg-info/dependency_links.txt
+scanner.egg-info/entry_points.txt
+scanner.egg-info/requires.txt
+scanner.egg-info/top_level.txt
+scanner.egg-info/zip-safe
+scanner/scripts/__init__.py
+scanner/scripts/barcode.py
+scanner/scripts/main.py
+scanner/scripts/utils.py

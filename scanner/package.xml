@@ -1,5 +1,5 @@
 <package format="3">
-  <name>yolip</name>
+  <name>scanner</name>
   <version>1.0.0</version>
   <description>TODO: A yolo+clip pkg</description>
   <maintainer email="Hiromichi123@qq.com">Hiromichi</maintainer>
@@ -10,16 +10,17 @@
   <depend>torchvision</depend>
   <depend>ultralytics</depend>
   <depend>opencv-python</depend>
-  <depend>pyyaml</depend>
   <depend>matplotlib</depend>
   <depend>tqdm</depend>
   <depend>numpy</depend>
   <depend>nav_msgs</depend>
-  
-  <depend>messages</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
   <depend>sensor_msgs</depend>
   <depend>cv_bridge</depend>
-  <depend>ros2_tools_msgs</depend>
+  <depend>ros2_tools</depend>
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
 
   <export>
     <build_type>ament_python</build_type>

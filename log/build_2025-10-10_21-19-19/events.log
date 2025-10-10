@@ -1,0 +1,261 @@
+[0.000000] (-) TimerEvent: {}
+[0.000482] (ros2_tools) JobQueued: {'identifier': 'ros2_tools', 'dependencies': OrderedDict()}
+[0.000804] (scanner) JobQueued: {'identifier': 'scanner', 'dependencies': OrderedDict([('ros2_tools', '/home/jetson/ros2/barcode_scanner/install/ros2_tools')])}
+[0.000962] (ros2_tools) JobStarted: {'identifier': 'ros2_tools'}
+[0.017481] (ros2_tools) JobProgress: {'identifier': 'ros2_tools', 'progress': 'cmake'}
+[0.018629] (ros2_tools) JobProgress: {'identifier': 'ros2_tools', 'progress': 'build'}
+[0.019702] (ros2_tools) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetson/ros2/barcode_scanner/build/ros2_tools', '--', '-j8', '-l8'], 'cwd': '/home/jetson/ros2/barcode_scanner/build/ros2_tools', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.130 53405 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-385651c938df8a906869babee516bffd0ddb9829/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64:/home/jetson/utils/ws_livox/install/livox_ros_driver2/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera_msgs/lib:/home/jetson/utils/slam/install/fast_lio/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-385651c938df8a906869babee516bffd0ddb9829/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('TERM_PROGRAM_VERSION', '1.104.3'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1d8f5e37-dfe5-43cc-9758-7116a000ad18.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-385651c938df8a906869babee516bffd0ddb9829/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-385651c938df8a906869babee516bffd0ddb9829/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/ros2/barcode_scanner/install:/home/jetson/utils/realsense-ros/install:/home/jetson/utils/slam/install:/home/jetson/utils/ws_livox/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TORCH_INSTALL', 'https://developer.download.nvidia.com/compute/redist/jp/v61/pytorch/torch-2.5.0a0+872d972e41.nv24.08.17622132-cp310-cp310-linux_aarch64.whl'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/cli/servers/Stable-385651c938df8a906869babee516bffd0ddb9829/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9bd749ec09.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/ros2/barcode_scanner/install/scanner:/home/jetson/ros2/barcode_scanner/install/ros2_tools:/home/jetson/utils/ws_livox/install/livox_ros_driver2:/home/jetson/utils/realsense-ros/install/realsense2_description:/home/jetson/utils/realsense-ros/install/realsense2_camera:/home/jetson/utils/realsense-ros/install/realsense2_camera_msgs:/home/jetson/utils/slam/install/point_lio:/home/jetson/utils/slam/install/fast_lio:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/ros2/barcode_scanner/build/ros2_tools'), ('realsense2_DIR', '/usr/local/lib/cmake/realsense2'), ('SSH_CONNECTION', '192.168.2.130 53405 192.168.2.110 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/home/jetson/ros2/barcode_scanner/build/scanner:/home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages:/home/jetson/ros2/barcode_scanner/install/ros2_tools/local/lib/python3.10/dist-packages:/home/jetson/utils/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/jetson/utils/realsense-ros/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:/home/jetson/utils/slam/install/fast_lio/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/ros2/barcode_scanner/install/ros2_tools:/home/jetson/utils/ws_livox/install/livox_ros_driver2:/home/jetson/utils/realsense-ros/install/realsense2_description:/home/jetson/utils/realsense-ros/install/realsense2_camera:/home/jetson/utils/realsense-ros/install/realsense2_camera_msgs:/home/jetson/utils/slam/install/point_lio:/home/jetson/utils/slam/install/fast_lio:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble')]), 'shell': False}
+[0.068608] (ros2_tools) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099535] (-) TimerEvent: {}
+[0.200012] (-) TimerEvent: {}
+[0.300660] (-) TimerEvent: {}
+[0.307901] (ros2_tools) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.328474] (ros2_tools) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.392419] (ros2_tools) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.396497] (ros2_tools) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.400743] (-) TimerEvent: {}
+[0.405803] (ros2_tools) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.421132] (ros2_tools) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.440825] (ros2_tools) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.492095] (ros2_tools) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.494556] (ros2_tools) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.500846] (-) TimerEvent: {}
+[0.601391] (-) TimerEvent: {}
+[0.656107] (ros2_tools) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.701539] (-) TimerEvent: {}
+[0.734027] (ros2_tools) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.745948] (ros2_tools) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.765183] (ros2_tools) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.771154] (ros2_tools) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[0.776178] (ros2_tools) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.778438] (ros2_tools) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.801648] (-) TimerEvent: {}
+[0.902175] (-) TimerEvent: {}
+[0.903427] (ros2_tools) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.928784] (ros2_tools) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.959104] (ros2_tools) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[1.002303] (-) TimerEvent: {}
+[1.102876] (-) TimerEvent: {}
+[1.203520] (-) TimerEvent: {}
+[1.304127] (-) TimerEvent: {}
+[1.404672] (-) TimerEvent: {}
+[1.505318] (-) TimerEvent: {}
+[1.521195] (ros2_tools) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.605481] (-) TimerEvent: {}
+[1.706031] (-) TimerEvent: {}
+[1.806692] (-) TimerEvent: {}
+[1.907370] (-) TimerEvent: {}
+[2.008051] (-) TimerEvent: {}
+[2.108739] (-) TimerEvent: {}
+[2.209635] (-) TimerEvent: {}
+[2.310318] (-) TimerEvent: {}
+[2.410919] (-) TimerEvent: {}
+[2.432282] (ros2_tools) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.511072] (-) TimerEvent: {}
+[2.611603] (-) TimerEvent: {}
+[2.712153] (-) TimerEvent: {}
+[2.782382] (ros2_tools) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.812313] (-) TimerEvent: {}
+[2.826962] (ros2_tools) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.876478] (ros2_tools) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.877194] (ros2_tools) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.877547] (ros2_tools) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[2.912460] (-) TimerEvent: {}
+[2.996957] (ros2_tools) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.012549] (-) TimerEvent: {}
+[3.078973] (ros2_tools) StdoutLine: {'line': b'-- Generating done\n'}
+[3.106828] (ros2_tools) StdoutLine: {'line': b'-- Build files have been written to: /home/jetson/ros2/barcode_scanner/build/ros2_tools\n'}
+[3.112648] (-) TimerEvent: {}
+[3.165955] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_generator_c\x1b[0m\n'}
+[3.166852] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target d435_node\x1b[0m\n'}
+[3.185298] (ros2_tools) StdoutLine: {'line': b'[  5%] Built target ros2_tools__cpp\n'}
+[3.185870] (ros2_tools) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/ros2_tools__rosidl_generator_c.dir/rosidl_generator_c/ros2_tools/msg/detail/lidar_pose__functions.c.o\x1b[0m\n'}
+[3.200898] (ros2_tools) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_symlink_ros2_tools\n'}
+[3.203052] (ros2_tools) StdoutLine: {'line': b'[ 14%] Built target d435_node\n'}
+[3.203406] (ros2_tools) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.203945] (ros2_tools) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.206365] (ros2_tools) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.212784] (-) TimerEvent: {}
+[3.281649] (ros2_tools) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libros2_tools__rosidl_generator_c.so\x1b[0m\n'}
+[3.312917] (-) TimerEvent: {}
+[3.345488] (ros2_tools) StdoutLine: {'line': b'[ 25%] Built target ros2_tools__rosidl_generator_c\n'}
+[3.365142] (ros2_tools) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.365553] (ros2_tools) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.369572] (ros2_tools) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[3.413053] (-) TimerEvent: {}
+[3.514179] (-) TimerEvent: {}
+[3.602438] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_cpp\x1b[0m\n'}
+[3.614336] (-) TimerEvent: {}
+[3.634611] (ros2_tools) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros2_tools/msg/lidar_pose__type_support.cpp.o\x1b[0m\n'}
+[3.635104] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[3.658637] (ros2_tools) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros2_tools/msg/detail/lidar_pose__type_support.cpp.o\x1b[0m\n'}
+[3.665418] (ros2_tools) StdoutLine: {'line': b'running egg_info\n'}
+[3.667167] (ros2_tools) StdoutLine: {'line': b'writing ros2_tools.egg-info/PKG-INFO\n'}
+[3.668307] (ros2_tools) StdoutLine: {'line': b'writing dependency_links to ros2_tools.egg-info/dependency_links.txt\n'}
+[3.669325] (ros2_tools) StdoutLine: {'line': b'writing top-level names to ros2_tools.egg-info/top_level.txt\n'}
+[3.670114] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[3.676812] (ros2_tools) StdoutLine: {'line': b"reading manifest file 'ros2_tools.egg-info/SOURCES.txt'\n"}
+[3.678519] (ros2_tools) StdoutLine: {'line': b"writing manifest file 'ros2_tools.egg-info/SOURCES.txt'\n"}
+[3.701346] (ros2_tools) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros2_tools/msg/detail/dds_fastrtps/lidar_pose__type_support.cpp.o\x1b[0m\n'}
+[3.714580] (-) TimerEvent: {}
+[3.745790] (ros2_tools) StdoutLine: {'line': b'[ 42%] Built target ament_cmake_python_build_ros2_tools_egg\n'}
+[3.790954] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_c\x1b[0m\n'}
+[3.811797] (ros2_tools) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros2_tools/msg/lidar_pose__type_support.cpp.o\x1b[0m\n'}
+[3.814704] (-) TimerEvent: {}
+[3.820394] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[3.850103] (ros2_tools) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/ros2_tools__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros2_tools/msg/detail/lidar_pose__type_support_c.cpp.o\x1b[0m\n'}
+[3.873873] (ros2_tools) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libros2_tools__rosidl_typesupport_c.so\x1b[0m\n'}
+[3.900423] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[3.914870] (-) TimerEvent: {}
+[3.923465] (ros2_tools) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/ros2_tools__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros2_tools/msg/detail/lidar_pose__type_support.c.o\x1b[0m\n'}
+[3.951015] (ros2_tools) StdoutLine: {'line': b'[ 54%] Built target ros2_tools__rosidl_typesupport_c\n'}
+[3.992809] (ros2_tools) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking C shared library libros2_tools__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[4.015020] (-) TimerEvent: {}
+[4.056961] (ros2_tools) StdoutLine: {'line': b'[ 57%] Built target ros2_tools__rosidl_typesupport_introspection_c\n'}
+[4.115169] (-) TimerEvent: {}
+[4.138899] (ros2_tools) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX shared library libros2_tools__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[4.215328] (-) TimerEvent: {}
+[4.216323] (ros2_tools) StdoutLine: {'line': b'[ 60%] Built target ros2_tools__rosidl_typesupport_cpp\n'}
+[4.239031] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target lidar_data_node\x1b[0m\n'}
+[4.278425] (ros2_tools) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/lidar_data_node.dir/src/lidar_data_node.cpp.o\x1b[0m\n'}
+[4.315474] (-) TimerEvent: {}
+[4.377023] (ros2_tools) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libros2_tools__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[4.415626] (-) TimerEvent: {}
+[4.437372] (ros2_tools) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libros2_tools__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[4.476382] (ros2_tools) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libros2_tools__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[4.483303] (ros2_tools) StdoutLine: {'line': b'[ 71%] Built target ros2_tools__rosidl_typesupport_introspection_cpp\n'}
+[4.515776] (-) TimerEvent: {}
+[4.567808] (ros2_tools) StdoutLine: {'line': b'[ 71%] Built target ros2_tools__rosidl_typesupport_fastrtps_cpp\n'}
+[4.601526] (ros2_tools) StdoutLine: {'line': b'[ 71%] Built target ros2_tools__rosidl_typesupport_fastrtps_c\n'}
+[4.615916] (-) TimerEvent: {}
+[4.640803] (ros2_tools) StdoutLine: {'line': b'[ 71%] Built target ros2_tools\n'}
+[4.678626] (ros2_tools) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[4.716039] (-) TimerEvent: {}
+[4.816544] (-) TimerEvent: {}
+[4.917012] (-) TimerEvent: {}
+[5.017523] (-) TimerEvent: {}
+[5.118012] (-) TimerEvent: {}
+[5.211080] (ros2_tools) StdoutLine: {'line': b'[ 74%] Built target ros2_tools__py\n'}
+[5.218137] (-) TimerEvent: {}
+[5.232377] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_generator_py\x1b[0m\n'}
+[5.256882] (ros2_tools) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/ros2_tools__rosidl_generator_py.dir/rosidl_generator_py/ros2_tools/msg/_lidar_pose_s.c.o\x1b[0m\n'}
+[5.318298] (-) TimerEvent: {}
+[5.418847] (-) TimerEvent: {}
+[5.440757] (ros2_tools) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/ros2_tools/libros2_tools__rosidl_generator_py.so\x1b[0m\n'}
+[5.510496] (ros2_tools) StdoutLine: {'line': b'[ 80%] Built target ros2_tools__rosidl_generator_py\n'}
+[5.518984] (-) TimerEvent: {}
+[5.529177] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[5.529593] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[5.529839] (ros2_tools) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[5.553839] (ros2_tools) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/ros2_tools__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[5.554268] (ros2_tools) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/ros2_tools__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[5.554438] (ros2_tools) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/ros2_tools__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/ros2_tools/_ros2_tools_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[5.619140] (-) TimerEvent: {}
+[5.719682] (-) TimerEvent: {}
+[5.724343] (ros2_tools) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/ros2_tools/ros2_tools_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[5.730848] (ros2_tools) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/ros2_tools/ros2_tools_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[5.741729] (ros2_tools) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/ros2_tools/ros2_tools_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[5.792856] (ros2_tools) StdoutLine: {'line': b'[ 97%] Built target ros2_tools__rosidl_typesupport_fastrtps_c__pyext\n'}
+[5.799879] (ros2_tools) StdoutLine: {'line': b'[ 97%] Built target ros2_tools__rosidl_typesupport_c__pyext\n'}
+[5.812514] (ros2_tools) StdoutLine: {'line': b'[ 97%] Built target ros2_tools__rosidl_typesupport_introspection_c__pyext\n'}
+[5.819776] (-) TimerEvent: {}
+[5.920365] (-) TimerEvent: {}
+[6.021054] (-) TimerEvent: {}
+[6.121789] (-) TimerEvent: {}
+[6.222485] (-) TimerEvent: {}
+[6.323180] (-) TimerEvent: {}
+[6.423873] (-) TimerEvent: {}
+[6.524560] (-) TimerEvent: {}
+[6.625248] (-) TimerEvent: {}
+[6.725959] (-) TimerEvent: {}
+[6.826645] (-) TimerEvent: {}
+[6.927324] (-) TimerEvent: {}
+[7.028002] (-) TimerEvent: {}
+[7.128702] (-) TimerEvent: {}
+[7.229403] (-) TimerEvent: {}
+[7.330112] (-) TimerEvent: {}
+[7.430808] (-) TimerEvent: {}
+[7.531492] (-) TimerEvent: {}
+[7.632162] (-) TimerEvent: {}
+[7.732859] (-) TimerEvent: {}
+[7.833586] (-) TimerEvent: {}
+[7.934259] (-) TimerEvent: {}
+[8.034950] (-) TimerEvent: {}
+[8.135636] (-) TimerEvent: {}
+[8.236321] (-) TimerEvent: {}
+[8.337028] (-) TimerEvent: {}
+[8.437773] (-) TimerEvent: {}
+[8.538499] (-) TimerEvent: {}
+[8.639187] (-) TimerEvent: {}
+[8.739771] (-) TimerEvent: {}
+[8.840480] (-) TimerEvent: {}
+[8.941175] (-) TimerEvent: {}
+[8.945621] (ros2_tools) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KLidarDataNode::LidarDataNode()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.946207] (ros2_tools) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:15:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[Kqos_profile\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.946536] (ros2_tools) StderrLine: {'line': b'   15 |         rclcpp::QoS \x1b[01;35m\x1b[Kqos_profile\x1b[m\x1b[K = rclcpp::QoS(rclcpp::KeepLast(10)).best_effort();\n'}
+[8.946816] (ros2_tools) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.966283] (ros2_tools) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid LidarDataNode::msgDispose(const Pose&, const Header&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.966751] (ros2_tools) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:59:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kinput_header\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[8.967025] (ros2_tools) StderrLine: {'line': b'   59 |         lidar_pose.header.stamp = \x1b[01;31m\x1b[Kinput_header\x1b[m\x1b[K.stamp;  // \xe4\xbd\xbf\xe7\x94\xa8\xe8\xbe\x93\xe5\x85\xa5\xe6\xb6\x88\xe6\x81\xaf\xe7\x9a\x84\xe6\x97\xb6\xe9\x97\xb4\xe6\x88\xb3\n'}
+[8.967273] (ros2_tools) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.967509] (ros2_tools) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:61:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[Klidar_pose\x1b[m\x1b[K\xe2\x80\x99\n'}
+[8.967750] (ros2_tools) StderrLine: {'line': b'   61 |         \x1b[01;31m\x1b[Klidar_pose\x1b[m\x1b[K.x = x;\n'}
+[8.968226] (ros2_tools) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.968561] (ros2_tools) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:42:88:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kheader\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.968854] (ros2_tools) StderrLine: {'line': b'   42 |     void msgDispose(const geometry_msgs::msg::Pose &pose, \x1b[01;35m\x1b[Kconst std_msgs::msg::Header &header\x1b[m\x1b[K) {\n'}
+[8.969111] (ros2_tools) StderrLine: {'line': b'      |                                                           \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[9.041346] (-) TimerEvent: {}
+[9.142062] (-) TimerEvent: {}
+[9.242786] (-) TimerEvent: {}
+[9.343483] (-) TimerEvent: {}
+[9.444198] (-) TimerEvent: {}
+[9.544911] (-) TimerEvent: {}
+[9.645591] (-) TimerEvent: {}
+[9.746170] (-) TimerEvent: {}
+[9.846864] (-) TimerEvent: {}
+[9.947554] (-) TimerEvent: {}
+[10.048250] (-) TimerEvent: {}
+[10.148955] (-) TimerEvent: {}
+[10.249680] (-) TimerEvent: {}
+[10.350366] (-) TimerEvent: {}
+[10.451050] (-) TimerEvent: {}
+[10.551749] (-) TimerEvent: {}
+[10.652429] (-) TimerEvent: {}
+[10.753135] (-) TimerEvent: {}
+[10.853878] (-) TimerEvent: {}
+[10.954578] (-) TimerEvent: {}
+[11.055297] (-) TimerEvent: {}
+[11.156025] (-) TimerEvent: {}
+[11.256727] (-) TimerEvent: {}
+[11.357426] (-) TimerEvent: {}
+[11.458153] (-) TimerEvent: {}
+[11.558850] (-) TimerEvent: {}
+[11.659546] (-) TimerEvent: {}
+[11.760230] (-) TimerEvent: {}
+[11.860932] (-) TimerEvent: {}
+[11.961628] (-) TimerEvent: {}
+[12.062350] (-) TimerEvent: {}
+[12.163049] (-) TimerEvent: {}
+[12.263768] (-) TimerEvent: {}
+[12.364501] (-) TimerEvent: {}
+[12.465212] (-) TimerEvent: {}
+[12.565925] (-) TimerEvent: {}
+[12.666606] (-) TimerEvent: {}
+[12.767289] (-) TimerEvent: {}
+[12.867971] (-) TimerEvent: {}
+[12.968645] (-) TimerEvent: {}
+[13.069336] (-) TimerEvent: {}
+[13.170055] (-) TimerEvent: {}
+[13.270767] (-) TimerEvent: {}
+[13.371464] (-) TimerEvent: {}
+[13.472165] (-) TimerEvent: {}
+[13.572845] (-) TimerEvent: {}
+[13.673565] (-) TimerEvent: {}
+[13.774272] (-) TimerEvent: {}
+[13.801245] (ros2_tools) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/lidar_data_node.dir/build.make:76: CMakeFiles/lidar_data_node.dir/src/lidar_data_node.cpp.o] Error 1\n'}
+[13.802034] (ros2_tools) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:595: CMakeFiles/lidar_data_node.dir/all] Error 2\n'}
+[13.802813] (ros2_tools) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[13.808575] (ros2_tools) CommandEnded: {'returncode': 2}
+[13.842932] (ros2_tools) JobEnded: {'identifier': 'ros2_tools', 'rc': 2}
+[13.853990] (scanner) JobSkipped: {'identifier': 'scanner'}
+[13.854150] (-) EventReactorShutdown: {}

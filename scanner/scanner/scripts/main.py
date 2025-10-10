@@ -6,14 +6,13 @@ from message_filters import Subscriber, ApproximateTimeSynchronizer
 import numpy as np
 import cv2
 import math
-
 from cv_bridge import CvBridge, CvBridgeError
-from sensor_msgs.msg import Image
-from std_msgs.msg import Empty, CameraInfo
-from ros2_tools_msgs.msg import EulerAnglesPose
+from sensor_msgs.msg import Image, CameraInfo
+from std_msgs.msg import Empty
 
-from barcode import Barcode, BarcodeManager
-from utils import utils
+from .barcode import Barcode, BarcodeManager
+from .utils import utils, model_cut
+from ros2_tools.msg import LidarPose
 
 class FrameData:
     def __init__(self, rgb_img, depth_img, odom_msg):
@@ -52,9 +51,9 @@ class scanner_node(utils):
         )
 
         # 图像+里程计
-        self.rgb_sub = Subscriber(Image, '/camera/camera/color/image_raw', qos_profile)
-        self.depth_sub = Subscriber(Image, '/camera/camera/depth/image_rect_raw', qos_profile)
-        self.odom_sub = Subscriber(EulerAnglesPose, '/lidar/euler_angles_pose', qos_profile)
+        self.rgb_sub = Subscriber(self, Image, '/camera/camera/color/image_raw', qos_profile=qos_profile)
+        self.depth_sub = Subscriber(self, Image, '/camera/camera/depth/image_rect_raw', qos_profile=qos_profile)
+        self.odom_sub = Subscriber(self, LidarPose, '/lidar_data', qos_profile=qos_profile)
         self.time_sync = ApproximateTimeSynchronizer( # 时间近似同步器
             [self.rgb_sub, self.depth_sub, self.odom_sub],
             queue_size=10,
@@ -110,7 +109,9 @@ class scanner_node(utils):
     def camera_info_cb(self, msg):
         if not self.d435_info.received: # 只回调一次
             self.d435_info.fx, self.d435_info.fy, self.d435_info.cx, self.d435_info.cy = msg.k[0], msg.k[4], msg.k[2], msg.k[5]
-    
+            self.get_logger().info(f"接收到d435内参: fx={self.camera_fx}, fy={self.camera_fy}, cx={self.camera_cx}, cy={self.camera_cy}")
+            self.d435_info.received = True
+
     # 同步回调
     def ts_cb(self, rgb_msg, depth_msg, odom_msg):
         try:
@@ -142,7 +143,7 @@ class scanner_node(utils):
     def classify(self):
         img_copy = self.rgb_img.copy()
         try:
-            YOLO_results = self.infer(self.rgb_img) # 进行yolo推理
+            YOLO_results = model_cut.predict(self.rgb_img) # 进行yolo推理
         except Exception as e:
             self.get_logger().error(f"YOLO推理失败: {e}")
             return img_copy

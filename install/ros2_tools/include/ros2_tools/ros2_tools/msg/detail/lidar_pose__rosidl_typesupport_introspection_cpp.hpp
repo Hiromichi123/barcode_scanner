@@ -1,0 +1,1 @@
+/home/jetson/ros2/barcode_scanner/build/ros2_tools/rosidl_typesupport_introspection_cpp/ros2_tools/msg/detail/lidar_pose__rosidl_typesupport_introspection_cpp.hpp

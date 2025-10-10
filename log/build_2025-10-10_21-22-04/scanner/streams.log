@@ -1,0 +1,17 @@
+[1.112s] Invoking command in '/home/jetson/ros2/barcode_scanner/build/scanner': LD_LIBRARY_PATH=/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64:/home/jetson/utils/ws_livox/install/livox_ros_driver2/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera_msgs/lib:/home/jetson/utils/slam/install/fast_lio/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/jetson/ros2/barcode_scanner/build/scanner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/ros2/barcode_scanner/build/scanner/build --no-deps symlink_data
+[1.574s] running develop
+[1.857s] running egg_info
+[1.858s] writing scanner.egg-info/PKG-INFO
+[1.858s] writing dependency_links to scanner.egg-info/dependency_links.txt
+[1.858s] writing entry points to scanner.egg-info/entry_points.txt
+[1.858s] writing requirements to scanner.egg-info/requires.txt
+[1.859s] writing top-level names to scanner.egg-info/top_level.txt
+[1.862s] reading manifest file 'scanner.egg-info/SOURCES.txt'
+[1.863s] writing manifest file 'scanner.egg-info/SOURCES.txt'
+[1.866s] running build_ext
+[1.866s] Creating /home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages/scanner.egg-link (link to .)
+[1.868s] Installing scanner script to /home/jetson/ros2/barcode_scanner/install/scanner/lib/scanner
+[1.869s] 
+[1.869s] Installed /home/jetson/ros2/barcode_scanner/build/scanner
+[1.869s] running symlink_data
+[1.933s] Invoked command in '/home/jetson/ros2/barcode_scanner/build/scanner' returned '0': LD_LIBRARY_PATH=/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64:/home/jetson/utils/ws_livox/install/livox_ros_driver2/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera_msgs/lib:/home/jetson/utils/slam/install/fast_lio/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/jetson/ros2/barcode_scanner/build/scanner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/ros2/barcode_scanner/build/scanner/build --no-deps symlink_data

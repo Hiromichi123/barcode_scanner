@@ -1,0 +1,49 @@
+[0.022s] Invoking command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --build /home/jetson/ros2/barcode_scanner/build/ros2_tools -- -j8 -l8
+[0.105s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_generator_c[0m
+[0.123s] [  2%] Built target ros2_tools__cpp
+[0.126s] [ 11%] Built target ros2_tools__rosidl_generator_c
+[0.136s] [ 17%] Built target d435_node
+[0.141s] [ 17%] Built target ament_cmake_python_symlink_ros2_tools
+[0.143s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_introspection_cpp[0m
+[0.143s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_cpp[0m
+[0.143s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_fastrtps_cpp[0m
+[0.145s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_c[0m
+[0.154s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_fastrtps_c[0m
+[0.157s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_introspection_c[0m
+[0.166s] [ 25%] Built target ros2_tools__rosidl_typesupport_c
+[0.168s] [ 48%] Built target ros2_tools__rosidl_typesupport_introspection_cpp
+[0.168s] [ 51%] Built target ros2_tools__rosidl_typesupport_fastrtps_cpp
+[0.169s] [ 48%] Built target ros2_tools__rosidl_typesupport_cpp
+[0.181s] [ 65%] Built target ros2_tools__rosidl_typesupport_introspection_c
+[0.181s] [ 68%] Built target ros2_tools__rosidl_typesupport_fastrtps_c
+[0.194s] [35m[1mConsolidate compiler generated dependencies of target lidar_data_node[0m
+[0.217s] [ 68%] Built target ros2_tools
+[0.229s] [ 71%] [32mBuilding CXX object CMakeFiles/lidar_data_node.dir/src/lidar_data_node.cpp.o[0m
+[0.255s] [ 74%] Built target ros2_tools__py
+[0.274s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_generator_py[0m
+[0.297s] [ 80%] Built target ros2_tools__rosidl_generator_py
+[0.316s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_c__pyext[0m
+[0.316s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_fastrtps_c__pyext[0m
+[0.317s] [35m[1mConsolidate compiler generated dependencies of target ros2_tools__rosidl_typesupport_introspection_c__pyext[0m
+[0.340s] [ 91%] Built target ros2_tools__rosidl_typesupport_c__pyext
+[0.340s] [ 91%] Built target ros2_tools__rosidl_typesupport_fastrtps_c__pyext
+[0.344s] [ 97%] Built target ros2_tools__rosidl_typesupport_introspection_c__pyext
+[0.601s] running egg_info
+[0.602s] writing ros2_tools.egg-info/PKG-INFO
+[0.603s] writing dependency_links to ros2_tools.egg-info/dependency_links.txt
+[0.603s] writing top-level names to ros2_tools.egg-info/top_level.txt
+[0.607s] reading manifest file 'ros2_tools.egg-info/SOURCES.txt'
+[0.608s] writing manifest file 'ros2_tools.egg-info/SOURCES.txt'
+[0.666s] [ 97%] Built target ament_cmake_python_build_ros2_tools_egg
+[4.812s] [01m[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:[m[K In constructor ‘[01m[KLidarDataNode::LidarDataNode()[m[K’:
+[4.813s] [01m[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:15:21:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kqos_profile[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[4.813s]    15 |         rclcpp::QoS [01;35m[Kqos_profile[m[K = rclcpp::QoS(rclcpp::KeepLast(10)).best_effort();
+[4.813s]       |                     [01;35m[K^~~~~~~~~~~[m[K
+[4.817s] [01m[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:[m[K In member function ‘[01m[Kvoid LidarDataNode::msgDispose(const Pose&, const Header&)[m[K’:
+[4.818s] [01m[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:61:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Klidar_pose[m[K’
+[4.818s]    61 |         [01;31m[Klidar_pose[m[K.x = x;
+[4.818s]       |         [01;31m[K^~~~~~~~~~[m[K
+[9.618s] gmake[2]: *** [CMakeFiles/lidar_data_node.dir/build.make:76: CMakeFiles/lidar_data_node.dir/src/lidar_data_node.cpp.o] Error 1
+[9.619s] gmake[1]: *** [CMakeFiles/Makefile2:595: CMakeFiles/lidar_data_node.dir/all] Error 2
+[9.619s] gmake: *** [Makefile:146: all] Error 2
+[9.624s] Invoked command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --build /home/jetson/ros2/barcode_scanner/build/ros2_tools -- -j8 -l8

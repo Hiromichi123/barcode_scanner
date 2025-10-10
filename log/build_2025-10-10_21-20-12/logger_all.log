@@ -1,0 +1,192 @@
+[0.194s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.194s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff8d8749d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff8da02140>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff8da02140>>)
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.487s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jetson/ros2/barcode_scanner'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extension 'ignore'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extension 'ignore_ament_install'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extensions ['colcon_pkg']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extension 'colcon_pkg'
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extensions ['colcon_meta']
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extension 'colcon_meta'
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extensions ['ros']
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_tools) by extension 'ros'
+[0.517s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_tools' with type 'ros.ament_cmake' and name 'ros2_tools'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extensions ['ignore', 'ignore_ament_install']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extension 'ignore'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extension 'ignore_ament_install'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extensions ['colcon_pkg']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extension 'colcon_pkg'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extensions ['colcon_meta']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extension 'colcon_meta'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extensions ['ros']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(scanner) by extension 'ros'
+[0.521s] DEBUG:colcon.colcon_core.package_identification:Package 'scanner' with type 'ros.ament_python' and name 'scanner'
+[0.521s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.521s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.521s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.521s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.521s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.559s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.559s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.562s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/jetson/ros2/barcode_scanner/install
+[0.563s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/jetson/utils/realsense-ros/install
+[0.564s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/jetson/utils/slam/install
+[0.565s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetson/utils/ws_livox/install
+[0.567s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 273 installed packages in /opt/ros/humble
+[0.589s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'cmake_args' from command line to 'None'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'cmake_target' from command line to 'None'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'cmake_clean_cache' from command line to 'False'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'cmake_clean_first' from command line to 'False'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'cmake_force_configure' from command line to 'False'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'ament_cmake_args' from command line to 'None'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'catkin_cmake_args' from command line to 'None'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'ros2_tools' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.656s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_tools' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/ros2/barcode_scanner/build/ros2_tools', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/ros2/barcode_scanner/install/ros2_tools', 'merge_install': False, 'path': '/home/jetson/ros2/barcode_scanner/ros2_tools', 'symlink_install': True, 'test_result_base': None}
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'cmake_args' from command line to 'None'
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'cmake_target' from command line to 'None'
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'cmake_clean_first' from command line to 'False'
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'cmake_force_configure' from command line to 'False'
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'ament_cmake_args' from command line to 'None'
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.657s] Level 5:colcon.colcon_core.verb:set package 'scanner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.657s] DEBUG:colcon.colcon_core.verb:Building package 'scanner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/ros2/barcode_scanner/build/scanner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/ros2/barcode_scanner/install/scanner', 'merge_install': False, 'path': '/home/jetson/ros2/barcode_scanner/scanner', 'symlink_install': True, 'test_result_base': None}
+[0.658s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.660s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.660s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetson/ros2/barcode_scanner/ros2_tools' with build type 'ament_cmake'
+[0.660s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetson/ros2/barcode_scanner/ros2_tools'
+[0.664s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.665s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.665s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --build /home/jetson/ros2/barcode_scanner/build/ros2_tools -- -j8 -l8
+[17.346s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --build /home/jetson/ros2/barcode_scanner/build/ros2_tools -- -j8 -l8
+[17.367s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --install /home/jetson/ros2/barcode_scanner/build/ros2_tools
+[17.515s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_tools)
+[17.516s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/ros2/barcode_scanner/build/ros2_tools' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/ros2/barcode_scanner/install/scanner:/opt/ros/humble /usr/bin/cmake --install /home/jetson/ros2/barcode_scanner/build/ros2_tools
+[17.523s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools' for CMake module files
+[17.526s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools' for CMake config files
+[17.528s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_tools', 'cmake_prefix_path')
+[17.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/cmake_prefix_path.ps1'
+[17.532s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/cmake_prefix_path.dsv'
+[17.533s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/cmake_prefix_path.sh'
+[17.537s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib'
+[17.537s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_tools', 'ld_library_path_lib')
+[17.538s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/ld_library_path_lib.ps1'
+[17.540s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/ld_library_path_lib.dsv'
+[17.541s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/ld_library_path_lib.sh'
+[17.542s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/bin'
+[17.543s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/pkgconfig/ros2_tools.pc'
+[17.544s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/python3.10/site-packages'
+[17.544s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/bin'
+[17.546s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.ps1'
+[17.549s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.dsv'
+[17.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.sh'
+[17.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.bash'
+[17.557s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.zsh'
+[17.560s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/colcon-core/packages/ros2_tools)
+[17.563s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_tools)
+[17.564s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools' for CMake module files
+[17.566s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools' for CMake config files
+[17.569s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_tools', 'cmake_prefix_path')
+[17.569s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/cmake_prefix_path.ps1'
+[17.571s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/cmake_prefix_path.dsv'
+[17.572s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/cmake_prefix_path.sh'
+[17.574s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib'
+[17.574s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_tools', 'ld_library_path_lib')
+[17.575s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/ld_library_path_lib.ps1'
+[17.576s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/ld_library_path_lib.dsv'
+[17.577s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/hook/ld_library_path_lib.sh'
+[17.579s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/bin'
+[17.579s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/pkgconfig/ros2_tools.pc'
+[17.580s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib/python3.10/site-packages'
+[17.580s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/ros2_tools/bin'
+[17.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.ps1'
+[17.583s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.dsv'
+[17.584s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.sh'
+[17.586s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.bash'
+[17.587s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/ros2_tools/package.zsh'
+[17.588s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/ros2/barcode_scanner/install/ros2_tools/share/colcon-core/packages/ros2_tools)
+[17.589s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jetson/ros2/barcode_scanner/scanner' with build type 'ament_python'
+[17.590s] Level 1:colcon.colcon_core.shell:create_environment_hook('scanner', 'ament_prefix_path')
+[17.590s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/hook/ament_prefix_path.ps1'
+[17.592s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/hook/ament_prefix_path.dsv'
+[17.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/hook/ament_prefix_path.sh'
+[17.596s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.596s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.072s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetson/ros2/barcode_scanner/scanner'
+[18.073s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[18.074s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.692s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/ros2/barcode_scanner/build/scanner': LD_LIBRARY_PATH=/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64:/home/jetson/utils/ws_livox/install/livox_ros_driver2/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera_msgs/lib:/home/jetson/utils/slam/install/fast_lio/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/jetson/ros2/barcode_scanner/build/scanner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/ros2/barcode_scanner/build/scanner/build --no-deps symlink_data
+[19.562s] Level 1:colcon.colcon_core.shell:create_environment_hook('scanner', 'pythonpath_develop')
+[19.563s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/build/scanner/share/scanner/hook/pythonpath_develop.ps1'
+[19.565s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/ros2/barcode_scanner/build/scanner' returned '0': LD_LIBRARY_PATH=/home/jetson/ros2/barcode_scanner/install/ros2_tools/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64:/home/jetson/utils/ws_livox/install/livox_ros_driver2/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera/lib:/home/jetson/utils/realsense-ros/install/realsense2_camera_msgs/lib:/home/jetson/utils/slam/install/fast_lio/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/jetson/ros2/barcode_scanner/build/scanner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/ros2/barcode_scanner/build/scanner/build --no-deps symlink_data
+[19.566s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/ros2/barcode_scanner/build/scanner/share/scanner/hook/pythonpath_develop.dsv'
+[19.567s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/build/scanner/share/scanner/hook/pythonpath_develop.sh'
+[19.569s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/scanner' for CMake module files
+[19.571s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/scanner' for CMake config files
+[19.573s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/scanner/lib'
+[19.573s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/scanner/bin'
+[19.573s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/scanner/lib/pkgconfig/scanner.pc'
+[19.574s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/scanner/lib/python3.10/site-packages'
+[19.574s] Level 1:colcon.colcon_core.shell:create_environment_hook('scanner', 'pythonpath')
+[19.575s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/hook/pythonpath.ps1'
+[19.577s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/hook/pythonpath.dsv'
+[19.578s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/hook/pythonpath.sh'
+[19.580s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/ros2/barcode_scanner/install/scanner/bin'
+[19.581s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(scanner)
+[19.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/package.ps1'
+[19.584s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/package.dsv'
+[19.586s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/package.sh'
+[19.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/package.bash'
+[19.589s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/ros2/barcode_scanner/install/scanner/share/scanner/package.zsh'
+[19.590s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/ros2/barcode_scanner/install/scanner/share/colcon-core/packages/scanner)
+[19.592s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[19.593s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[19.593s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[19.593s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[19.613s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[19.613s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[19.613s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[19.649s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[19.650s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/ros2/barcode_scanner/install/local_setup.ps1'
+[19.654s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson/ros2/barcode_scanner/install/_local_setup_util_ps1.py'
+[19.659s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/ros2/barcode_scanner/install/setup.ps1'
+[19.665s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/ros2/barcode_scanner/install/local_setup.sh'
+[19.667s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson/ros2/barcode_scanner/install/_local_setup_util_sh.py'
+[19.669s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/ros2/barcode_scanner/install/setup.sh'
+[19.674s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/ros2/barcode_scanner/install/local_setup.bash'
+[19.676s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/ros2/barcode_scanner/install/setup.bash'
+[19.682s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/ros2/barcode_scanner/install/local_setup.zsh'
+[19.684s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/ros2/barcode_scanner/install/setup.zsh'

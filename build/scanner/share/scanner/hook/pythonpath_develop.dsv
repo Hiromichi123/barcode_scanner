@@ -1,0 +1,1 @@
+prepend-non-duplicate;PYTHONPATH;/home/jetson/ros2/barcode_scanner/build/scanner
