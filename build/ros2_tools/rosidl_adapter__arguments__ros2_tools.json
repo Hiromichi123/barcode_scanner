@@ -1,6 +1,0 @@
-{
-  "package_name": "ros2_tools",
-  "non_idl_tuples": [
-    "/home/jetson/ros2/barcode_scanner/ros2_tools:msg/LidarPose.msg"
-  ]
-}

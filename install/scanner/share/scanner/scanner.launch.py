@@ -1,1 +1,0 @@
-/home/jetson/ros2/barcode_scanner/build/scanner/launch/scanner.launch.py

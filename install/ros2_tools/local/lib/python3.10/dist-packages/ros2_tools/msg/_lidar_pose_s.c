@@ -1,1 +1,0 @@
-/home/jetson/ros2/barcode_scanner/build/ros2_tools/rosidl_generator_py/ros2_tools/msg/_lidar_pose_s.c

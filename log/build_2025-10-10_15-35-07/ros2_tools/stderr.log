@@ -1,6 +1,0 @@
-[01m[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:[m[K In constructor ‘[01m[KLidarDataNode::LidarDataNode()[m[K’:
-[01m[K/home/jetson/ros2/barcode_scanner/ros2_tools/src/lidar_data_node.cpp:15:21:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kqos_profile[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
-   15 |         rclcpp::QoS [01;35m[Kqos_profile[m[K = rclcpp::QoS(rclcpp::KeepLast(10)).best_effort();
-      |                     [01;35m[K^~~~~~~~~~~[m[K
-/usr/bin/ld: warning: libopencv_imgcodecs.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_imgcodecs.so.408
-/usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.408
