@@ -117,13 +117,12 @@ class scanner_node(utils):
         try:
             rgb_img = self.bridge.imgmsg_to_cv2(rgb_msg, "bgr8")
             depth_img = self.bridge.imgmsg_to_cv2(depth_msg, "32FC1")
+            # 封装一帧数据放入队列
+            self.current_frame = FrameData(rgb_img, depth_img, odom_msg)
+            self.process_queue.put(self.current_frame)
         except CvBridgeError as e:
             self.get_logger().error(f"图像转换失败: {e}")
             return
-
-        # 封装一帧数据放入队列
-        self.current_frame = FrameData(rgb_img, depth_img, odom_msg)
-        self.process_queue.put(self.current_frame)
 
     # 处理线程
     def sub_thread(self):
@@ -143,7 +142,7 @@ class scanner_node(utils):
     def classify(self):
         img_copy = self.rgb_img.copy()
         try:
-            YOLO_results = model_cut.predict(self.rgb_img) # 进行yolo推理
+            YOLO_results = self.infer(self.rgb_img) # 进行yolo推理
         except Exception as e:
             self.get_logger().error(f"YOLO推理失败: {e}")
             return img_copy

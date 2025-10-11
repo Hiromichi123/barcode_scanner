@@ -54,8 +54,11 @@ class utils(Node):
         return self
     
     # 推理中心区域，返回全部yolo结果list
-    def infer(img, confidence_threshold: float = 0.5) -> List[Barcode]:
-        results = model_cut(img, verbose=False)
+    def infer(self, img: np.ndarray, confidence_threshold: float = 0.5) -> List[Barcode]:
+        if not isinstance(img, np.ndarray):
+            raise TypeError(f"输入必须是 np.ndarray，当前类型: {type(img)}")
+
+        results = model_cut(img)
         result_list = []
 
         # 计算中心区域边界
