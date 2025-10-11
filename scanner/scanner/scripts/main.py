@@ -94,16 +94,16 @@ class scanner_node(utils):
         return self.current_frame.depth_img
     @property
     def x(self):
-        return self.current_frame.odom_msg.position.x
+        return self.current_frame.odom_msg.x
     @property
     def y(self):
-        return self.current_frame.odom_msg.position.y
+        return self.current_frame.odom_msg.y
     @property
     def z(self):
-        return self.current_frame.odom_msg.position.z
+        return self.current_frame.odom_msg.z
     @property
     def yaw(self):
-        return self.current_frame.odom_msg.orientation.yaw
+        return self.current_frame.odom_msg.yaw
     
     # d435内参回调
     def camera_info_cb(self, msg):
@@ -157,7 +157,8 @@ class scanner_node(utils):
             center_x, center_y = result.get_center_point()
             center_x_pixel = max(0, min(int(center_x), width - 1)) # 防止越界
             center_y_pixel = max(0, min(int(center_y), height - 1))
-            depth_value = self.depth_img[center_y_pixel, center_x_pixel]
+            depth_value = self.depth_img[center_y_pixel, center_x_pixel]/1000.0 # 深度值，单位m
+            cv2.drawMarker(img_copy, (center_x_pixel, center_y_pixel), (255, 0, 0), markerType=cv2.MARKER_CROSS, markerSize=10, thickness=2)
             if depth_value < 0.3 or depth_value > 2.0 or np.isnan(depth_value):
                 self.get_logger().info(f"无效深度值: {depth_value}m")
                 continue
@@ -196,7 +197,7 @@ class scanner_node(utils):
 
             # 5. 判重
             result.set_3d_global_coordinates(global_x, global_y, global_z) # 设置全局坐标
-            self.barcode_manager.add_barcode(result) # 添加新扫码结果
+            self.barcode_manager.add_new_barcode(result) # 添加新扫码结果
 
             # 6. 绘制结果
             x1, y1, x2, y2 = map(int, result.box)

@@ -35,22 +35,21 @@ def generate_launch_description():
         launch_arguments={"rviz": "False"}.items(),
     )
 
-    d435 = IncludeLaunchDescription(
-        PythonLaunchDescriptionSource([
-            PathJoinSubstitution([
-                FindPackageShare("realsense2_camera"),
-                "launch",
-                "rs_launch.py"
-            ])
-        ]),
-        launch_arguments={
-            "color_width": "1280",
-            "color_height": "720",
-            "color_fps": "30",
-            "depth_width": "1280",
-            "depth_height": "720",
-            "depth_fps": "30",
-        }.items()
+    d435 = Node(
+        package='realsense2_camera',
+        executable='realsense2_camera_node',
+        name='camera',
+        parameters=[{
+            'enable_color': True,
+            'enable_depth': True,
+            'rgb_camera.color_profile': '848x480x30',
+            'depth_module.depth_profile': '848x480x30',
+            'enable_infra1': True,
+            'enable_infra2': True,
+            'enable_sync': False,
+            'rgb_camera.power_line_frequency': 2,
+        }],
+        output='screen'
     )
 
     lidar_data_node = Node(
