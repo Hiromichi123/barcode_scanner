@@ -84,7 +84,7 @@ class BarcodeManager:
     2. 计算是否为重复
     3. 添加新检测到的二维码
     """
-    def __init__(self, distance_threshold: float = 0.05, save_file: str = "scanned_barcodes.json"):
+    def __init__(self, distance_threshold: float = 0.1, save_file: str = "scanned_barcodes.json"):
         self.scanned_barcodes: List[Barcode] = []  # 存储结果
         self.distance_threshold = distance_threshold  # 判重距离阈值
         self.save_file = save_file
@@ -92,13 +92,10 @@ class BarcodeManager:
         self.load_from_file() # 自动加载已保存的数据
     
     def is_duplicate(self, new_barcode: Barcode) -> bool:
-        if not new_barcode.global_x or not new_barcode.global_y or not new_barcode.global_z:
-            return False  # 坐标不完整，无法判断
-        
-        for new_barcode in self.scanned_barcodes:
+        for exist_barcode in self.scanned_barcodes:
             # 检查全局坐标距离
-            distance = self.calculate_3d_distance(new_barcode, new_barcode)
-            
+            distance = self.calculate_3d_distance(new_barcode, exist_barcode)
+
             # 如果空间距离小于阈值，认为是重复
             if distance < self.distance_threshold:
                 return True
@@ -136,7 +133,7 @@ class BarcodeManager:
         
         return math.sqrt(dx*dx + dy*dy + dz*dz)
 
-    # 保存扫描记录到文件
+    # 保存扫描记录到json文件
     def save_to_file(self):
         try:
             data = {
@@ -148,9 +145,9 @@ class BarcodeManager:
                 json.dump(data, f, indent=2, ensure_ascii=False)
         except Exception as e:
             print(f"保存扫描记录失败: {e}")
-    
+
+    # 从json文件加载扫描记录
     def load_from_file(self):
-        """从文件加载扫描记录"""
         try:
             if os.path.exists(self.save_file):
                 with open(self.save_file, 'r', encoding='utf-8') as f:

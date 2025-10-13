@@ -21,14 +21,9 @@ class utils(Node):
 
         # 初始化扫码管理器
         self.barcode_manager = BarcodeManager(
-            distance_threshold=0.05,
+            distance_threshold=0.1,
             save_file="scanned_Barcodes.json"
         )
-
-    # 日志输出
-    def info(self, msg: str):
-        self.get_logger().info(msg)
-        return self
     
     # 模型预热
     def warmup_model(self):
@@ -48,16 +43,18 @@ class utils(Node):
         self.ready_pub.publish(Empty())
         return self
 
+    # 日志输出
+    def info(self, msg: str):
+        self.get_logger().info(msg)
+        return self
+
     # spin一次
     def spin_once(self):
         rclpy.spin_once(self, timeout_sec=0.1)
         return self
     
     # 推理中心区域，返回全部yolo结果list
-    def infer(self, img: np.ndarray, confidence_threshold: float = 0.5) -> List[Barcode]:
-        if not isinstance(img, np.ndarray):
-            raise TypeError(f"输入必须是 np.ndarray，当前类型: {type(img)}")
-
+    def infer(self, img: np.ndarray, confidence_threshold: float = 0.3) -> List[Barcode]:
         results = model_cut(img)
         result_list = []
 

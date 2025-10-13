@@ -46,7 +46,8 @@ def generate_launch_description():
             'depth_module.depth_profile': '848x480x30',
             'enable_infra1': True,
             'enable_infra2': True,
-            'enable_sync': False,
+            'enable_sync': True, # 同步深度和彩色图像
+            #'aligen_depth.enable': True, # 深度图对齐彩色图
             'rgb_camera.power_line_frequency': 2,
         }],
         output='screen'

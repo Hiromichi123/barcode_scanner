@@ -171,7 +171,7 @@ class scanner_node(utils):
 
             # 3. 坐标系转换，相机系 → 机体系
             # 相机安装偏移
-            camera_offset_x = 0.05  # 相对雷达中心向前10cm
+            camera_offset_x = 0.05  # 相对雷达中心向前5cm
             camera_offset_y = 0.0   # 相对雷达中心线上
             camera_offset_z = 0.05  # 相对雷达基座向下5cm
 
